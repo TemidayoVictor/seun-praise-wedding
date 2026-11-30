@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+echo '
+# Large videos — compress before committing
+*.MP4
+*.MOV
+public/videos/*-ORIGINAL*' >> .gitignore
