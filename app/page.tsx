@@ -3,6 +3,7 @@ import { Footer } from "@/components/layout/Footer";
 import { FloatingNav } from "@/components/layout/FloatingNav";
 import { Hero } from "@/components/sections/Hero";
 import { OurStory } from "@/components/sections/OurStory";
+import { Proposal } from "@/components/sections/Proposal";
 import { WeddingEvents } from "@/components/sections/WeddingEvents";
 import { OrderOfService } from "@/components/sections/OrderOfService";
 import { Hymns } from "@/components/sections/Hymns";
@@ -20,6 +21,7 @@ export default function HomePage() {
       <main className="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]">
         <Hero />
         <OurStory />
+        <Proposal />
         <WeddingEvents />
         <OrderOfService />
         <Hymns />

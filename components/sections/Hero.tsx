@@ -47,14 +47,14 @@ export function Hero() {
                     &ldquo;{wedding.tagline}&rdquo;
                 </p>
 
-                <div className="relative w-full max-w-3xl rounded-t-[140px] rounded-b-xl overflow-hidden shadow-2xl mb-space-2xl bg-surface-porcelain">
-                    <div className="aspect-[16/10] w-full relative">
+                <div className="relative w-full max-w-md md:max-w-lg mx-auto rounded-t-[140px] rounded-b-xl overflow-hidden shadow-2xl mb-space-2xl bg-surface-porcelain">
+                    <div className="aspect-[3/4] w-full relative">
                         <Image
                             src={wedding.images.hero}
                             alt="Oluwaseun Christianah and Oluwakiteni Praise smiling together in a romantic sunlit English garden setting"
                             fill
-                            sizes="(min-width: 768px) 768px, 100vw"
-                            className="object-cover"
+                            sizes="(min-width: 768px) 512px, 100vw"
+                            className="object-cover object-[center_30%]"
                             priority
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-on-surface/40 via-transparent to-transparent" />

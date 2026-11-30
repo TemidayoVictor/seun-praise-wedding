@@ -18,7 +18,7 @@ export function Gallery() {
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-gutter">
-                    <div className="sm:col-span-2 sm:row-span-2 relative rounded-xl overflow-hidden shadow-sm group bg-surface-container aspect-[4/3] sm:aspect-auto sm:min-h-[320px]">
+                    <div className="sm:col-span-2 sm:row-span-2 relative rounded-xl overflow-hidden shadow-sm group bg-surface-container aspect-[4/5] sm:aspect-auto sm:min-h-[320px]">
                         <Image
                             src={featured.src}
                             alt={featured.alt}

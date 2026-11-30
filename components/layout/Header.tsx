@@ -9,16 +9,21 @@ export function Header() {
 
     return (
         <header className="fixed top-0 left-0 right-0 z-50 bg-surface-ivory/90 backdrop-blur-md border-b border-gold-border/30">
-            <div className="h-20 max-w-[1120px] mx-auto px-margin lg:px-margin-desktop flex items-center justify-between gap-space-md">
-                <div className="flex items-center gap-space-sm">
+            <div className="h-20 max-w-[1440px] mx-auto px-margin lg:px-margin-desktop flex items-center justify-between gap-space-md">
+                {/* Logo — locked to its width */}
+                <div className="flex items-center gap-space-sm shrink-0">
                     <Image
                         src={wedding.images.monogram}
                         alt="Oluwaseun & Oluwakiteni Wedding Monogram"
                         width={32}
                         height={32}
-                        className="h-8 w-auto object-contain"
+                        className="h-8 w-8 object-contain shrink-0"
                     />
-                    <Link href="#hero" className="flex flex-col" onClick={() => setOpen(false)}>
+                    <Link
+                        href="#hero"
+                        className="flex flex-col whitespace-nowrap"
+                        onClick={() => setOpen(false)}
+                    >
                         <span className="font-script-accent text-headline-sm text-on-surface tracking-wide">
                             Oluwaseun &amp; Oluwakiteni
                         </span>
@@ -28,31 +33,47 @@ export function Header() {
                     </Link>
                 </div>
 
-                <nav className="hidden xl:flex items-center gap-space-lg">
-                    {wedding.nav.map((item, idx) => (
-                        <a
-                            key={item.href}
-                            href={item.href}
-                            className={`font-label-lg text-label-lg uppercase tracking-wider py-1 transition-colors ${idx === 0
-                                    ? "text-primary font-semibold border-b border-primary"
+                {/* Nav — takes remaining space, centers itself */}
+                <nav className="hidden xl:flex flex-1 items-center justify-center gap-space-md 2xl:gap-space-lg">
+                    {wedding.nav.map((item, idx) => {
+                        const isActive = idx === 0;
+                        return (
+                            <a
+                                key={item.href}
+                                href={item.href}
+                                aria-current={isActive ? "page" : undefined}
+                                className={`group relative py-2 whitespace-nowrap font-label-lg text-label-lg uppercase tracking-wider transition-colors duration-300 ${isActive
+                                    ? "text-primary font-semibold"
                                     : "text-on-surface-variant hover:text-primary"
-                                }`}
-                        >
-                            {item.label}
-                        </a>
-                    ))}
+                                    }`}
+                            >
+                                {item.label}
+                                <span
+                                    aria-hidden="true"
+                                    className={`pointer-events-none absolute inset-x-0 -bottom-0.5 h-px origin-center bg-gold-border transition-transform duration-300 ease-out ${isActive ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"
+                                        }`}
+                                />
+                            </a>
+                        );
+                    })}
                 </nav>
 
-                <div className="flex items-center gap-space-sm">
+                {/* Actions — locked to their width */}
+                <div className="flex items-center gap-space-sm shrink-0">
                     <a
                         href="#service"
-                        className="hidden sm:inline-flex items-center px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg uppercase tracking-wider border border-gold-border hover:bg-primary transition-colors shadow-sm"
+                        className="hidden lg:inline-flex items-center px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg uppercase tracking-wider border border-gold-border hover:bg-primary transition-colors shadow-sm whitespace-nowrap"
                     >
-                        Service Programme &amp; Hymns
+                        <span className="hidden 2xl:inline">
+                            Service Programme &amp; Hymns
+                        </span>
+                        <span className="2xl:hidden">Programme</span>
                     </a>
-                    <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
-                        <span className="material-symbols-outlined text-on-primary text-[18px]">person</span>
-                    </div>
+                    {/* <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0">
+                        <span className="material-symbols-outlined text-on-primary text-[18px]">
+                            person
+                        </span>
+                    </div> */}
                     <button
                         type="button"
                         aria-label="Toggle navigation menu"

@@ -30,8 +30,10 @@ export interface ServiceItem {
   title: string;
   by?: string;
   description: string;
-  variant?: "default" | "hymn" | "vows" | "final";
+  variant?: "default" | "hymn" | "vows" | "final" | "expanded";
   link?: { href: string; label: string };
+  hymn?: string;
+  subItems?: ServiceSubItem[];
 }
 
 export type HymnSection =
@@ -41,7 +43,7 @@ export type HymnSection =
 export interface Hymn {
   id: number;
   number: string;
-  category: "processional" | "praise" | "adoration";
+  category: "processional" | "congregational";
   categoryLabel: string;
   title: string;
   author: string;
@@ -79,4 +81,23 @@ export interface GalleryItem {
 export interface NavItem {
   label: string;
   href: string;
+}
+
+export interface OfficiatingMinister {
+  title: string;
+  name: string;
+}
+
+export interface ServiceSubItem {
+  label: string;
+  title: string;
+  speaker?: string;
+  paragraphs?: string[];
+  voices?: { who: string; text: string; response?: string }[];
+  note?: string;
+}
+
+export interface PhotographySession {
+  title: string;
+  icon: string;
 }

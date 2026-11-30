@@ -6,8 +6,7 @@ import type { Hymn, ThemeColor } from "@/lib/types";
 const CATEGORIES = [
     { value: "all", label: "All Hymns" },
     { value: "processional", label: "Processional" },
-    { value: "adoration", label: "Adoration" },
-    { value: "praise", label: "Praise" },
+    { value: "congregational", label: "Congregational" },
 ] as const;
 
 type CategoryValue = (typeof CATEGORIES)[number]["value"];
@@ -108,8 +107,8 @@ export function Hymns() {
                                 type="button"
                                 onClick={() => setCategory(c.value)}
                                 className={`px-3 py-1 rounded text-label-md font-label-md uppercase tracking-wider transition-colors ${category === c.value
-                                        ? "bg-primary text-on-primary shadow-sm"
-                                        : "bg-surface-ivory text-on-surface hover:bg-surface-container"
+                                    ? "bg-primary text-on-primary shadow-sm"
+                                    : "bg-surface-ivory text-on-surface hover:bg-surface-container"
                                     }`}
                             >
                                 {c.label}
