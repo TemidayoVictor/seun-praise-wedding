@@ -25,7 +25,7 @@ export function Header() {
                         onClick={() => setOpen(false)}
                     >
                         <span className="font-script-accent text-headline-sm text-on-surface tracking-wide">
-                            Oluwaseun &amp; Oluwakiteni
+                            Seun &amp; Praise
                         </span>
                         <span className="font-label-md text-label-md text-tertiary uppercase tracking-widest">
                             The Holy Matrimony

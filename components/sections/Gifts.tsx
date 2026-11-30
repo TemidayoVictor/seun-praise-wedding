@@ -18,41 +18,45 @@ export function Gifts() {
                     </p>
                 </div>
 
-                <div className="max-w-xl mx-auto bg-surface-porcelain rounded-xl p-space-xl shadow-md border-t-4 border-primary">
+                <div className="max-w-xl mx-auto bg-surface-porcelain rounded-xl p-space-lg sm:p-space-xl shadow-md border-t-4 border-primary">
+                    {/* Bank header */}
                     <div className="flex items-center gap-space-md mb-space-md">
-                        <div className="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+                        <div className="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">
                             <span className="material-symbols-outlined text-[24px]">account_balance</span>
                         </div>
-                        <div>
-                            <span className="font-label-md text-label-md uppercase tracking-wider text-text-muted">
+                        <div className="min-w-0">
+                            <span className="font-label-md text-label-md uppercase tracking-wider text-text-muted block">
                                 Direct Bank Blessing
                             </span>
-                            <h3 className="font-headline-sm text-headline-sm text-on-surface">{wedding.bank.name}</h3>
+                            <h3 className="font-headline-sm text-headline-sm text-on-surface">
+                                {wedding.bank.name}
+                            </h3>
                         </div>
                     </div>
 
+                    {/* Account details */}
                     <div className="bg-surface-ivory p-space-md rounded-lg mb-space-lg space-y-space-sm">
                         <div>
                             <span className="font-label-md text-label-md uppercase tracking-wider text-text-muted block">
                                 Account Name
                             </span>
-                            <p className="font-body-lg text-body-lg font-semibold text-on-surface">
+                            <p className="font-body-md sm:font-body-lg text-body-md sm:text-body-lg font-semibold text-on-surface break-words">
                                 {wedding.bank.accountName}
                             </p>
                         </div>
-                        <div className="flex items-center justify-between pt-space-xs border-t border-gold-border/30">
+                        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-space-sm pt-space-sm border-t border-gold-border/30">
                             <div>
                                 <span className="font-label-md text-label-md uppercase tracking-wider text-text-muted block">
                                     Account Number
                                 </span>
-                                <p className="font-headline-md text-headline-md text-primary font-mono font-bold tracking-wider">
+                                <p className="font-headline-sm sm:font-headline-md text-headline-sm sm:text-headline-md text-primary font-mono font-bold tracking-wider">
                                     {wedding.bank.accountNumber}
                                 </p>
                             </div>
                             <CopyButton
                                 value={wedding.bank.accountNumber}
                                 defaultLabel="Copy Number"
-                                className="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider hover:bg-primary-container transition-colors shadow-sm"
+                                className="inline-flex items-center justify-center gap-space-xs px-space-md py-space-xs rounded bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider hover:bg-primary-container transition-colors shadow-sm self-stretch sm:self-auto"
                             />
                         </div>
                     </div>
