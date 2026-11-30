@@ -1,0 +1,65 @@
+import type { CoupleMember, NavItem } from "./types";
+
+export const wedding = {
+    couple: {
+        bride: {
+            fullName: "Oluwaseun Christianah",
+            firstName: "Oluwaseun",
+            role: "The Bride",
+            roleColor: "secondary",
+            bio: "A woman of gentle strength, boundless grace, and an unwavering devotion to God. Oluwaseun brings quiet elegance and joy into every room she enters. Her love for worship, family warmth, and nurturing spirits make her the true anchor of this holy union.",
+            memoryLabel: "Cherished Memory",
+            memory: "Our evening walks after prayer, where hours felt like seconds, and every conversation confirmed God's presence in our footsteps.",
+            phone: "+2348135916655",
+            phoneDisplay: "+234 813 591 6655",
+            whatsapp: "2348135916655",
+        } satisfies CoupleMember,
+        groom: {
+            fullName: "Oluwakiteni Praise",
+            firstName: "Oluwakiteni",
+            role: "The Groom",
+            roleColor: "primary",
+            bio: "A man of deep faith, steadfast resolve, and unwavering loyalty. Oluwakiteni walks with humility and a protective heart. He views this sacred covenant not merely as a milestone, but as a lifelong commitment to honour, lead, and love as Christ loves the Church.",
+            memoryLabel: "Groom's Perspective",
+            memory: "When I met Oluwaseun, I found peace. Her prayers and purity of heart gave me the clarity that she was my ordained helper for life.",
+            phone: "+2347013893418",
+            phoneDisplay: "+234 701 389 3418",
+            whatsapp: "2347013893418",
+        } satisfies CoupleMember,
+    },
+    date: {
+        iso: "2026-12-12T08:00:00+01:00",
+        display: "Saturday, 12 December 2026",
+        location: "Lagos • Nigeria • December 2026",
+    },
+    tagline: "Two hearts, one promise, forever united by God's sovereign grace.",
+    verse: {
+        text: "Therefore what God has joined together, let no one separate.",
+        reference: "Mark 10:9",
+    },
+    hashtags: ["#SeunKiteni2026", "#CovenantOfGrace"],
+    bank: {
+        name: "Guaranty Trust Bank (GTBank)",
+        accountName: "Oluwakiteni Praise & Oluwaseun Christianah",
+        accountNumber: "0123456789",
+    },
+    rsvpDeadline: "15 November 2026",
+    images: {
+        monogram: "https://lh3.googleusercontent.com/aida-public/AB6AXuDvW90RNTgvWv8bbVFJtafrJATdj9MQHDxXcEe3fZFNqjjQG0d1NhvT3dvHwjUK0n3ThpdKuthhp6KHZuhwcb5HWT70RgLd6VN3qTEmGhm7Ao6_INdDgomm8h0vkF9uPuKIGVpWdbGE9GOL97uhJpjbl18LHmm2GBVTohcViaIYCOH-9doELs1jtqct3aqkE5qiiJwss63Top9n4dXgL9WPK_Wm9rYrxaDqHQfNlYYA",
+        hero: "https://lh3.googleusercontent.com/aida-public/AB6AXuBKmCEquhSTR90dX8_aB8_crGRzNoCTWwP4hHVn4FNv44bnpGK3wb50zROW_X7x4sUcwrhg5_hmj_lLs04EC7F5Y_uV5YgCFXvd-V39b_OMqEcMVTBn_2Qor-Yq45igYsGgFWBRYn_ZxX_9M-o_gdbR12dAJxPVgMKyaEFYDDlFA1VLM0T-6nSwO6SusxfFLivgRFtRbKBLyBX1SwyIzPqV0YkccoPuEfJz8R-_ks4r",
+        bride: "https://lh3.googleusercontent.com/aida-public/AB6AXuAaKMI9Kb_B6RozmyIwRj79tCnB4WlpascNr8EIIefz3Vnhil0fKn3Cuzp_EcCbxRef0QqRArqjRIBzdvNwhPvVUddRo_tvMiOUymhcuIbiE3pgplYTz1oCC3N1epawevwF6QY771qyv6VB21MZfS3Dj97BpE168jqLGmkQdjJhD51CRCSLx-GSZ9KPst5_Q4ZJe1JWnDjIDJOPZ7C-N2-bSDMLUvzTDSo-OO0Qz07V",
+        groom: "https://lh3.googleusercontent.com/aida-public/AB6AXuBeGA2erCRXHEyXxFx-NZtj-fiuB6NE6FrB_vCDues9bhYa1WYo_3UaoWPteP6nITtChS9p_3hlP1YiXiHJGQXaZfgnVc5cx7RS1pZ8mIa1p8G7fT74_thyWz5ob1BrpHxP-0tXAho_64mYkrl6KUOJaka7t6Zn9SzPCxpBqUbKgKSMSj3zShXN6K-tHY0plVaaZ0gJgPGfxsyeRRKhPcnfiu1syOWUzcPgDFrI0ilH",
+        map: "https://lh3.googleusercontent.com/aida-public/AB6AXuCoMmj2oQmAWEZ8VDBR8lMWffe622qb2rN2CYu6SqRTY2d4twN6NiMuwHDl-okemXPkPn9NoxiY5rovQX8C-MblFzkNfqEMBXCnbPeZhvDMHxuqjM8pZPloRA_p0wvMTOf18r7cz3xmfOrTIPWOtx5rTrzpPU5DI4roHYVsivV7WDj2cCidqNAmTEaIkQsUU9eGMxLsStN-5JvMZweX3CTY3NgfexpAemBeXDBlKsAM",
+    },
+    nav: [
+        { label: "Home", href: "#hero" },
+        { label: "Our Story", href: "#story" },
+        { label: "Events", href: "#events" },
+        { label: "Order of Service", href: "#service" },
+        { label: "Hymns", href: "#hymns" },
+        { label: "Colours", href: "#dresscode" },
+        { label: "Gallery", href: "#gallery" },
+        { label: "Gifts", href: "#gifts" },
+        { label: "RSVP", href: "#rsvp" },
+    ] satisfies NavItem[],
+};
