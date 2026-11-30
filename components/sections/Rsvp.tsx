@@ -84,7 +84,7 @@ export function Rsvp() {
 
                                 <div className="flex items-center gap-space-sm mt-auto">
                                     <a
-                                        href={`https://wa.me/${member.whatsapp}?text=${encodeURIComponent(`Hello ${member.firstName}, congratulations! I am confirming my wedding attendance.`)}`}
+                                        href={`https://wa.me/${member.whatsapp}?text=${encodeURIComponent(`Good Day, I am confirming my wedding attendance.`)}`}
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className={`flex-1 inline-flex items-center justify-center gap-space-xs py-space-sm rounded-lg font-label-lg text-label-lg uppercase tracking-wider transition-colors shadow-sm ${btnClass}`}

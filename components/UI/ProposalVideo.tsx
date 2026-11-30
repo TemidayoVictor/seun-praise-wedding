@@ -44,11 +44,11 @@ export function ProposalVideo({
 
                     {/* Play button */}
                     <div className="absolute inset-0 flex items-center justify-center">
-                        <div className="relative w-20 h-20 md:w-24 md:h-24 rounded-full bg-surface-porcelain/95 backdrop-blur-sm flex items-center justify-center shadow-2xl transition-transform duration-300 group-hover:scale-110">
+                        <div className="relative w-20 h-20 md:w-24 md:h-24 rounded-full flex items-center justify-center shadow-2xl transition-transform duration-300 group-hover:scale-110">
                             {/* Soft gold ring */}
                             <span className="absolute inset-0 rounded-full border border-gold-border/60" />
                             <span
-                                className="material-symbols-outlined text-primary text-[44px] ml-1"
+                                className="material-symbols-outlined text-[64px] text-white ml-1"
                                 style={{ fontVariationSettings: "'FILL' 1" }}
                             >
                                 play_arrow

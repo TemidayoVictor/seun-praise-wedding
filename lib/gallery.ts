@@ -15,13 +15,4 @@ export const gallery: GalleryItem[] = [
     { src: "/images/trad1.jpg", alt: "Traditional engagement attire", caption: hashtag },
     { src: "/images/trad2.jpg", alt: "Traditional rites with family", caption: hashtag },
     { src: "/images/trad3.jpg", alt: "Cultural heritage celebration", caption: hashtag },
-    { src: "/images/pro1.jpeg", alt: "The proposal moment", caption: hashtag },
-    { src: "/images/pro2.jpeg", alt: "The moment she said yes", caption: hashtag },
-    { src: "/images/pro3.jpeg", alt: "Celebration after the proposal", caption: hashtag },
-    { src: "/images/pro4.jpeg", alt: "Joy in the moment", caption: hashtag },
-    { src: "/images/pro5.jpeg", alt: "The ring reveal", caption: hashtag },
-    { src: "/images/pro6.jpeg", alt: "Embracing after the proposal", caption: hashtag },
-    { src: "/images/pro7.jpeg", alt: "Tears of joy", caption: hashtag },
-    { src: "/images/pro8.jpeg", alt: "Together, newly engaged", caption: hashtag },
-    { src: "/images/pro9.jpeg", alt: "Closing shot, newly engaged", caption: hashtag },
 ];

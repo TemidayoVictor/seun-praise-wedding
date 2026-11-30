@@ -19,13 +19,13 @@ export const dressCode: DressCodeItem[] = [
         recommendedFor: "Gele head-ties, fili caps, floral boutonnieres, elegant evening gowns, and silk ties.",
         accentColor: "secondary",
     },
-    {
-        name: "Champagne & Ivory",
-        label: "Harmonious Neutral",
-        swatchClass: "bg-[#DFD3BD]",
-        textClass: "text-on-background",
-        description: "Understated nobility, purity of purpose, and refined warmth.",
-        recommendedFor: "Base fabrics, lace textures, metallic jewelry, cuff links, and complementary wraps.",
-        accentColor: "tertiary",
-    },
+    // {
+    //     name: "Champagne & Ivory",
+    //     label: "Harmonious Neutral",
+    //     swatchClass: "bg-[#DFD3BD]",
+    //     textClass: "text-on-background",
+    //     description: "Understated nobility, purity of purpose, and refined warmth.",
+    //     recommendedFor: "Base fabrics, lace textures, metallic jewelry, cuff links, and complementary wraps.",
+    //     accentColor: "tertiary",
+    // },
 ];

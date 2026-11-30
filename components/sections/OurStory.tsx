@@ -20,7 +20,7 @@ function CoupleCard({ member, image }: { member: CoupleMember; image: string }) 
                     className="object-cover transition-transform duration-500 hover:scale-105"
                 />
             </div>
-            <div className="p-space-xl flex-1 flex flex-col justify-between">
+            {/* <div className="p-space-xl flex-1 flex flex-col justify-between">
                 <div>
                     <span className={`font-label-md text-label-md uppercase tracking-widest block mb-1 ${roleColorMap[member.roleColor]}`}>
                         {member.role}
@@ -40,7 +40,7 @@ function CoupleCard({ member, image }: { member: CoupleMember; image: string }) 
                         &ldquo;{member.memory}&rdquo;
                     </p>
                 </div>
-            </div>
+            </div> */}
         </div>
     );
 }
@@ -106,12 +106,12 @@ export function OurStory() {
             <div className="max-w-[1120px] mx-auto px-margin lg:px-margin-desktop">
                 {/* Header + verse */}
                 <div className="text-center max-w-xl mx-auto mb-space-2xl">
-                    <span className="font-label-lg text-label-lg uppercase tracking-widest text-tertiary">
-                        Covenant of Love
+                    <span className="font-label-lg text-label-lg uppercase tracking-widest text-secondary">
+                        The Story of Us
                     </span>
-                    <h2 className="font-headline-lg text-headline-lg text-on-surface mt-space-xs mb-space-sm">
-                        The Bride &amp; The Groom
-                    </h2>
+                    <h3 className="font-headline-lg text-headline-lg text-on-surface mt-space-xs mb-space-sm">
+                        How It All Began
+                    </h3>
                     <div className="w-16 h-px bg-gold-border mx-auto mb-space-md" />
                     <div className="bg-surface-porcelain p-space-md rounded-xl shadow-sm">
                         <p className="font-body-md text-body-md italic text-primary">
@@ -131,19 +131,6 @@ export function OurStory() {
 
                 {/* How We Met — editorial two-column stories */}
                 <div className="pt-space-xl mt-space-2xl border-t border-gold-border/20">
-                    <div className="text-center max-w-xl mx-auto mb-space-2xl">
-                        <span className="font-label-lg text-label-lg uppercase tracking-widest text-secondary">
-                            The Story of Us
-                        </span>
-                        <h3 className="font-headline-lg text-headline-lg text-on-surface mt-space-xs mb-space-sm">
-                            How It All Began
-                        </h3>
-                        <div className="w-16 h-px bg-gold-border mx-auto mb-space-md" />
-                        <p className="font-body-md text-body-md text-on-surface-variant italic">
-                            From colleagues to confidants, from friendship to forever — two hearts, one story, written by God.
-                        </p>
-                    </div>
-
                     <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-gutter-desktop">
                         {/* Center divider (desktop only) */}
                         <div
@@ -157,25 +144,25 @@ export function OurStory() {
                         </div>
 
                         <StoryCard
-                            member={wedding.couple.groom}
-                            image={wedding.images.groom_2}
-                            label="From the Groom"
-                            paragraphs={wedding.loveStory.groom}
-                            accent="primary"
-                        />
-
-                        <StoryCard
                             member={wedding.couple.bride}
                             image={wedding.images.bride_2}
                             label="From the Bride"
                             paragraphs={wedding.loveStory.bride}
                             accent="secondary"
                         />
+
+                        <StoryCard
+                            member={wedding.couple.groom}
+                            image={wedding.images.groom_2}
+                            label="From the Groom"
+                            paragraphs={wedding.loveStory.groom}
+                            accent="primary"
+                        />
                     </div>
                 </div>
 
                 {/* Closing banner */}
-                <div className="bg-surface-ivory rounded-xl p-space-xl shadow-sm text-center max-w-3xl mx-auto mt-space-2xl">
+                {/* <div className="bg-surface-ivory rounded-xl p-space-xl shadow-sm text-center max-w-3xl mx-auto mt-space-2xl">
                     <span className="material-symbols-outlined text-secondary text-[32px] mb-space-xs">favorite</span>
                     <h4 className="font-headline-sm text-headline-sm text-on-surface mb-space-xs">
                         A Journey Written by God
@@ -183,7 +170,7 @@ export function OurStory() {
                     <p className="font-body-md text-body-md text-on-surface-variant">
                         What began as a simple hello at work has become a sacred covenant of love. Through teasing and tension, long conversations and shared prayers, friendship quietly blossomed into forever. On {wedding.date.display}, before our Creator and the people we love, we step forward together — grateful for every chapter behind us and full of joy for every one ahead.
                     </p>
-                </div>
+                </div> */}
             </div>
         </section>
     );

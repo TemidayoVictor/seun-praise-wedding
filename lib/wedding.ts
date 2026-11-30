@@ -10,9 +10,9 @@ export const wedding = {
             bio: "A woman of gentle strength, boundless grace, and an unwavering devotion to God. Oluwaseun brings quiet elegance and joy into every room she enters. Her love for worship, family warmth, and nurturing spirits make her the true anchor of this holy union.",
             memoryLabel: "Cherished Memory",
             memory: "Our evening walks after prayer, where hours felt like seconds, and every conversation confirmed God's presence in our footsteps.",
-            phone: "08171946492",
-            phoneDisplay: "+234 817 194 6492",
-            whatsapp: "2348171946492",
+            phone: "08135916655",
+            phoneDisplay: "+234 813 591 6655",
+            whatsapp: "2348135916655",
         } satisfies CoupleMember,
         groom: {
             fullName: "Oluwakiteni Praise",
@@ -22,9 +22,9 @@ export const wedding = {
             bio: "A man of deep faith, steadfast resolve, and unwavering loyalty. Oluwakiteni walks with humility and a protective heart. He views this sacred covenant not merely as a milestone, but as a lifelong commitment to honour, lead, and love as Christ loves the Church.",
             memoryLabel: "Groom's Perspective",
             memory: "When I met Oluwaseun, I found peace. Her prayers and purity of heart gave me the clarity that she was my ordained helper for life.",
-            phone: "08063717924",
-            phoneDisplay: "+234 806 371 7924",
-            whatsapp: "2348063717924",
+            phone: "07013893418",
+            phoneDisplay: "+234 701 389 3418",
+            whatsapp: "2347013893418",
         } satisfies CoupleMember,
     },
     date: {
@@ -37,7 +37,7 @@ export const wedding = {
         text: "Therefore what God has joined together, let no one separate.",
         reference: "Mark 10:9",
     },
-    hashtags: ["#SeunKiteni2026", "#CovenantOfGrace"],
+    hashtags: ["#MeettheAkinpelus", "#PSlovestory"],
     bank: {
         name: "OPAY",
         accountName: "Oluwaseun Biola Akanbi",
@@ -75,7 +75,7 @@ export const wedding = {
     },
     video: {
         src: "/videos/proposal.mp4",
-        poster: "/images/pro2.jpeg",
+        poster: "/images/pro4.jpeg",
         caption: "The Moment She Said Yes",
         orientation: "portrait" as const,
     },

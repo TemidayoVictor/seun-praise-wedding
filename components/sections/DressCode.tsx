@@ -24,10 +24,10 @@ export function DressCode() {
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-desktop mb-space-xl">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-desktop mb-space-xl max-w-4xl mx-auto">
                     {dressCode.map((item) => (
                         <div key={item.name} className="bg-surface-porcelain rounded-xl overflow-hidden shadow-sm flex flex-col">
-                            <div className={`h-32 p-space-md flex flex-col justify-end ${item.swatchClass} ${item.textClass}`}>
+                            <div className={`h-40 p-space-md flex flex-col justify-end ${item.swatchClass} ${item.textClass}`}>
                                 <span className="font-label-md text-label-md uppercase tracking-widest opacity-80">{item.label}</span>
                                 <span className="font-headline-sm text-headline-sm">{item.name}</span>
                             </div>
