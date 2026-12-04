@@ -125,7 +125,7 @@ export function RsvpForm() {
                         <option value="declining">Regretfully Declining</option>
                     </select>
                 </div> */}
-                {attending && (
+                {/* {attending && (
                     <div>
                         <label htmlFor="guest-count" className={labelCls}>Number of Seats</label>
                         <select id="guest-count" value={count}
@@ -135,7 +135,7 @@ export function RsvpForm() {
                             ))}
                         </select>
                     </div>
-                )}
+                )} */}
             </div>
 
             {Array.from({ length: seats }, (_, i) => (
@@ -151,20 +151,20 @@ export function RsvpForm() {
                 </div>
             ))}
 
-            <div>
+            {/* <div>
                 <label htmlFor="guest-phone" className={labelCls}>Phone / WhatsApp Number</label>
                 <input id="guest-phone" type="tel" required value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="e.g. +234 800 000 0000" className={inputCls} />
-            </div>
+            </div> */}
 
-            <div>
+            {/* <div>
                 <label htmlFor="guest-note" className={labelCls}>Prayer / Note for the Couple</label>
                 <textarea id="guest-note" rows={3} value={note}
                     onChange={(e) => setNote(e.target.value)}
                     placeholder="Share a prayer, scripture, or congratulatory message..."
                     className={inputCls} />
-            </div>
+            </div> */}
 
             <button type="submit" disabled={loading}
                 className="w-full py-space-sm rounded-lg bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-wider hover:bg-primary-container transition-colors shadow-sm mt-space-sm disabled:opacity-60">

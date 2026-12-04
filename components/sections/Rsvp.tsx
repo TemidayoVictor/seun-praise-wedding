@@ -3,7 +3,7 @@ import { wedding } from "@/lib/wedding";
 import { RsvpForm } from "../UI/RsvpForm";
 
 const steps = [
-    { icon: "edit_note", title: "Fill In Details", text: "Enter your name and phone number" },
+    { icon: "edit_note", title: "Fill In Details", text: "Enter your name" },
     { icon: "download", title: "Get Your Card", text: "Your access card downloads as a PDF" },
     { icon: "badge", title: "Present at the Door", text: "Show it at the entrance on the day" },
 ];
