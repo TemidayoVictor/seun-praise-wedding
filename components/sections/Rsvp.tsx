@@ -1,5 +1,12 @@
 import Image from "next/image";
 import { wedding } from "@/lib/wedding";
+import { RsvpForm } from "../UI/RsvpForm";
+
+const steps = [
+    { icon: "edit_note", title: "Fill In Details", text: "Enter your name and phone number" },
+    { icon: "download", title: "Get Your Card", text: "Your access card downloads as a PDF" },
+    { icon: "badge", title: "Present at the Door", text: "Show it at the entrance on the day" },
+];
 
 export function Rsvp() {
     const contacts = [
@@ -11,7 +18,7 @@ export function Rsvp() {
         <section id="rsvp" className="w-full bg-surface py-space-2xl">
             <div className="max-w-[1120px] mx-auto px-margin lg:px-margin-desktop">
                 {/* Header */}
-                <div className="text-center max-w-xl mx-auto mb-space-2xl">
+                <div className="text-center max-w-xl mx-auto mb-space-xl">
                     <span className="font-label-lg text-label-lg uppercase tracking-widest text-secondary">
                         Join Our Celebration
                     </span>
@@ -24,7 +31,7 @@ export function Rsvp() {
                     </p>
                 </div>
 
-                {/* Deadline banner — now prominent */}
+                {/* Deadline banner */}
                 <div className="max-w-2xl mx-auto bg-surface-porcelain rounded-xl p-space-lg shadow-sm border-t-4 border-secondary text-center mb-space-xl">
                     <span className="material-symbols-outlined text-secondary text-[28px]">event_available</span>
                     <span className="font-label-md text-label-md uppercase tracking-widest text-secondary block mt-space-xs mb-1">
@@ -38,7 +45,60 @@ export function Rsvp() {
                     </p>
                 </div>
 
-                {/* Contact cards — centered, side-by-side, richer */}
+                {/* RSVP form card */}
+                <div className="max-w-2xl mx-auto mb-space-2xl">
+                    {/* How it works */}
+                    <ol className="grid grid-cols-1 sm:grid-cols-3 gap-space-md mb-space-lg">
+                        {steps.map((step, i) => (
+                            <li key={step.title} className="flex sm:flex-col items-center sm:text-center gap-space-sm">
+                                <span className="relative shrink-0 w-12 h-12 rounded-full bg-surface-porcelain border border-gold-border/40 flex items-center justify-center">
+                                    <span className="material-symbols-outlined text-primary text-[22px]">{step.icon}</span>
+                                    <span className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-primary text-on-primary text-[11px] font-medium flex items-center justify-center">
+                                        {i + 1}
+                                    </span>
+                                </span>
+                                <div>
+                                    <p className="font-label-md text-label-md uppercase tracking-wider text-on-surface">
+                                        {step.title}
+                                    </p>
+                                    <p className="font-body-sm text-body-sm text-text-muted">{step.text}</p>
+                                </div>
+                            </li>
+                        ))}
+                    </ol>
+
+                    <div className="bg-surface-porcelain rounded-xl shadow-sm border border-gold-border/30 overflow-hidden">
+                        <div className="h-1 w-full bg-gradient-to-r from-secondary via-gold-border to-primary" />
+                        <div className="p-space-xl">
+                            <div className="text-center mb-space-lg">
+                                <h3 className="font-headline-sm text-headline-sm text-on-surface">
+                                    Reserve Your Seat
+                                </h3>
+                                <p className="font-body-sm text-body-sm text-text-muted mt-1">
+                                    Each access card admits one guest, so please enter every guest&apos;s name.
+                                </p>
+                            </div>
+                            <RsvpForm />
+                        </div>
+                    </div>
+                </div>
+
+                {/* Divider into contacts */}
+                <div className="text-center max-w-xl mx-auto mb-space-xl">
+                    <div className="flex items-center justify-center gap-space-sm mb-space-sm">
+                        <span className="w-12 h-px bg-gold-border" />
+                        <span className="material-symbols-outlined text-secondary text-[20px]">support_agent</span>
+                        <span className="w-12 h-px bg-gold-border" />
+                    </div>
+                    <h3 className="font-headline-sm text-headline-sm text-on-surface mb-1">
+                        Prefer to Confirm Directly?
+                    </h3>
+                    <p className="font-body-sm text-body-sm text-text-muted">
+                        Reach out to either team for any questions or special arrangements.
+                    </p>
+                </div>
+
+                {/* Contact cards */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-desktop max-w-4xl mx-auto">
                     {contacts.map(({ accent, label, member, image }) => {
                         const isPrimary = accent === "primary";
