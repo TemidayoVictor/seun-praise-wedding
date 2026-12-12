@@ -94,128 +94,50 @@ export const hymns: Hymn[] = [
             },
         ],
     },
-    // {
-    //     id: 2,
-    //     number: "03",
-    //     category: "congregational",
-    //     categoryLabel: "Congregational",
-    //     title: "O Happy Day That Fixed My Choice",
-    //     author: "Philip Doddridge (1755)",
-    //     accent: "secondary",
-    //     sections: [
-    //         {
-    //             type: "verse", number: 1, lines: [
-    //                 "O happy day that fixed my choice",
-    //                 "On Thee, my Savior and my God!",
-    //                 "Well may this glowing heart rejoice,",
-    //                 "And tell its raptures all abroad.",
-    //             ]
-    //         },
-    //         {
-    //             type: "chorus", label: "Refrain / Chorus", lines: [
-    //                 "Happy day, happy day, when Jesus washed my sins away!",
-    //                 "He taught me how to watch and pray, and live rejoicing ev'ry day;",
-    //                 "Happy day, happy day, when Jesus washed my sins away!",
-    //             ]
-    //         },
-    //         {
-    //             type: "verse", number: 2, lines: [
-    //                 "'Tis done, the great transaction's done;",
-    //                 "I am my Lord's, and He is mine;",
-    //                 "He drew me, and I followed on,",
-    //                 "Charmed to confess the voice divine.",
-    //             ]
-    //         },
-    //         {
-    //             type: "verse", number: 3, lines: [
-    //                 "Now rest, my long-divided heart,",
-    //                 "Fixed on this blissful center, rest;",
-    //                 "Nor ever from thy Lord depart,",
-    //                 "With Him of ev'ry good possessed.",
-    //             ]
-    //         },
-    //     ],
-    // },
-    // {
-    //     id: 3,
-    //     number: "04",
-    //     category: "congregational",
-    //     categoryLabel: "Congregational",
-    //     title: "All Hail the Power of Jesus' Name",
-    //     author: "Edward Perronet (1779)",
-    //     accent: "tertiary",
-    //     sections: [
-    //         {
-    //             type: "verse", number: 1, lines: [
-    //                 "All hail the pow'r of Jesus' Name! Let angels prostrate fall;",
-    //                 "Bring forth the royal diadem, and crown Him Lord of all;",
-    //                 "Bring forth the royal diadem, and crown Him Lord of all.",
-    //             ]
-    //         },
-    //         {
-    //             type: "verse", number: 2, lines: [
-    //                 "Ye chosen seed of Israel's race, ye ransomed from the fall,",
-    //                 "Hail Him who saves you by His grace, and crown Him Lord of all;",
-    //                 "Hail Him who saves you by His grace, and crown Him Lord of all.",
-    //             ]
-    //         },
-    //         {
-    //             type: "verse", number: 3, lines: [
-    //                 "Let ev'ry kindred, ev'ry tribe, on this terrestrial ball,",
-    //                 "To Him all majesty ascribe, and crown Him Lord of all;",
-    //                 "To Him all majesty ascribe, and crown Him Lord of all.",
-    //             ]
-    //         },
-    //         {
-    //             type: "verse", number: 4, lines: [
-    //                 "O that with yonder sacred throng we at His feet may fall!",
-    //                 "We'll join the everlasting song, and crown Him Lord of all;",
-    //                 "We'll join the everlasting song, and crown Him Lord of all!",
-    //             ]
-    //         },
-    //     ],
-    // },
-    // {
-    //     id: 4,
-    //     number: "05",
-    //     category: "congregational",
-    //     categoryLabel: "Congregational",
-    //     title: "Immortal, Invisible, God Only Wise",
-    //     author: "Walter Chalmers Smith (1867)",
-    //     accent: "primary",
-    //     sections: [
-    //         {
-    //             type: "verse", number: 1, lines: [
-    //                 "Immortal, invisible, God only wise,",
-    //                 "In light inaccessible hid from our eyes,",
-    //                 "Most blessed, most glorious, the Ancient of Days,",
-    //                 "Almighty, victorious, Thy great Name we praise.",
-    //             ]
-    //         },
-    //         {
-    //             type: "verse", number: 2, lines: [
-    //                 "Unresting, unhasting, and silent as light,",
-    //                 "Nor wanting, nor wasting, Thou rulest in might;",
-    //                 "Thy justice, like mountains, high soaring above",
-    //                 "Thy clouds, which are fountains of goodness and love.",
-    //             ]
-    //         },
-    //         {
-    //             type: "verse", number: 3, lines: [
-    //                 "To all, life Thou givest, to both great and small;",
-    //                 "In all life Thou livest, the true life of all;",
-    //                 "We blossom and flourish like leaves on the tree,",
-    //                 "And wither and perish, but nought changeth Thee.",
-    //             ]
-    //         },
-    //         {
-    //             type: "verse", number: 4, lines: [
-    //                 "Great Father of glory, pure Father of light,",
-    //                 "Thine angels adore Thee, all veiling their sight;",
-    //                 "All laud we would render; O help us to see",
-    //                 "'Tis only the splendor of light hideth Thee!",
-    //             ]
-    //         },
-    //     ],
-    // },
+
+    {
+        id: 6,
+        number: "03",
+        category: "processional",
+        categoryLabel: "Processional",
+        title: "To God Be the Glory",
+        author: "Fanny J. Crosby (1872)",
+        accent: "tertiary",
+        sections: [
+            {
+                type: "verse", number: 1, lines: [
+                    "To God be the glory, great things He hath done;",
+                    "So loved He the world that He gave us His Son,",
+                    "Who yielded His life an atonement for sin,",
+                    "And opened the life-gate that all may go in.",
+                ]
+            },
+            {
+                type: "chorus", label: "Refrain", lines: [
+                    "Praise the Lord, praise the Lord,",
+                    "Let the earth hear His voice!",
+                    "Praise the Lord, praise the Lord,",
+                    "Let the people rejoice!",
+                    "O come to the Father, through Jesus the Son,",
+                    "And give Him the glory, great things He hath done.",
+                ]
+            },
+            {
+                type: "verse", number: 2, lines: [
+                    "O perfect redemption, the purchase of blood,",
+                    "To every believer the promise of God;",
+                    "The vilest offender who truly believes,",
+                    "That moment from Jesus a pardon receives.",
+                ]
+            },
+            {
+                type: "verse", number: 3, lines: [
+                    "Great things He hath taught us, great things He hath done,",
+                    "And great our rejoicing through Jesus the Son;",
+                    "But purer, and higher, and greater will be",
+                    "Our wonder, our transport, when Jesus we see.",
+                ]
+            },
+        ],
+    },
 ];
